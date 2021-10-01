@@ -1,6 +1,6 @@
-| |Número do requisito | Descrição |Classificação | Dependências |Esforço |Relevância |Risco| 
-|-|--------------------|-----------|--------------|--------------|--------|-----------|-----|
-|requisitos|
+|Nome |Número do requisito | Descrição |Classificação | Dependências |Esforço |Relevância |Risco| 
+|--------------------|-----------|--------------|--------------|--------|-----------|-----|
+
 
 
 
