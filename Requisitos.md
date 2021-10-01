@@ -1,3 +1,9 @@
+| |Número do requisito | Descrição |Classificação | Dependências |Esforço |Relevância |Risco| 
+|-|--------------------|-----------|--------------|--------------|--------|-----------|-----|
+|requisitos|
+
+
+
 Carregar o jogo no software
 
 Avaliar os movimentos 
