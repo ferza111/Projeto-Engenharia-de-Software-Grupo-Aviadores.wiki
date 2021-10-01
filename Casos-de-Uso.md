@@ -28,6 +28,3 @@
 | Ações do Ator     | Ações do Sistema         |
 |:------------------|:-------------------------|
 | | | 
-
-
-![diagrama de uso](https://imgur.com/a/5OvvPjA)
