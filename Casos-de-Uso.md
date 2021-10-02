@@ -4,7 +4,7 @@
 | Atores            | Usuário |
 | Sumário           | Carrega o jogo no sistema |
 | Pré-Condições     | Ter um arquivo txt com as notações do jogo |
-| Pós-Condições     | O jogo é salvo no aparelho|
+| Pós-Condições     | O usuario recebe uma analise do jogo no momento atual|
 | Ponto de Inclusão | Não há                   |
 | Ponto de Extensão | Não há                   |
 
@@ -13,7 +13,19 @@
 
 | Ações do Ator     | Ações do Sistema         |
 |:------------------|:-------------------------|
-| 1. clica em carregar jogo| 2.le o arquivo do jogo<br> 3. faz um analise do momento atual<br>
+| 1. clica em carregar jogo| 2.le o arquivo do jogo<br> 3. faz um analise do momento atual|
+
+## Fluxo de Exceção a - Problema ao ler o arquivo (Ramificação do 2)
+
+| Ações do Ator     | Ações do Sistema         |
+|:------------------|:-------------------------|
+| | 2a. Sistema exibe mensagem de "Problema ao ler o arquivo"| 
+
+## Fluxo de Exceção b - Problema ao fazer a analise (Ramificação do 3)
+
+| Ações do Ator     | Ações do Sistema         |
+|:------------------|:-------------------------|
+| | 3b. Sistema exibe mensagem de "Problema ao fazer a analise"| 
 
 
 
