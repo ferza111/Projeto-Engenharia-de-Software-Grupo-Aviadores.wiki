@@ -1,30 +1,15 @@
 ## Carrega Jogo 
-|                   | Entregar Pedido        |
-|:------------------|:-------------------------|
-| Identificador     | CU003                    |
-| Atores            |  |
-| Sumário           |  |
-| Pré-Condições     |  |
-| Pós-Condições     |  |
-| Ponto de Inclusão |  |
-| Ponto de Extensão |  |
+
+| Atores            | usuário |
+| Sumário           | carrega o jogo no sistema |
+| Pré-Condições     | ter um arquivo txt com as notações do jogo |
+
 
 ## Fluxo Principal 
 
 | Ações do Ator     | Ações do Sistema         |
 |:------------------|:-------------------------|
-| 1.  | 2. |   
-|3.   | 4. |
-|5.   | 6. <br> 7. <br> 8. <br> | 
-                     
-## Fluxo Alternativo a - 
+| 1. clica em carregar jogo| 2.le o arquivo do jogo<br> 3. faz um analise do momento atual|   
 
-| Ações do Ator     | Ações do Sistema         |
-|:------------------|:-------------------------|
-| | | 
+##Fazer jogada
 
-## Fluxo Alternativo b - 
-
-| Ações do Ator     | Ações do Sistema         |
-|:------------------|:-------------------------|
-| | | 
