@@ -1,5 +1,5 @@
 ## Diagrama
-![diagrama de caso de uso](https://ibb.co/s52Kk5R)
+![diagrama de caso de uso](https://i.ibb.co/dbrP1bM/Capturar.jpg)
 ## Carregar Jogo 
 |Carregar Jogo| |
 |--------------|-----------------------------|
