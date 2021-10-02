@@ -10,7 +10,7 @@
 
 | Ações do Ator     | Ações do Sistema         |
 |:------------------|:-------------------------|
-| 1. clica em carregar jogo| 2.le o arquivo do jogo<br> 3. faz um analise do momento atual<br> 4. salva o jogo|   
+| 1. clica em carregar jogo| 2.le o arquivo do jogo<br> 3. faz um analise do momento atual<br>
 
 
 
