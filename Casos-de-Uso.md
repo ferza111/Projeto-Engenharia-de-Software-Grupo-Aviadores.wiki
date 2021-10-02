@@ -1,9 +1,12 @@
 ## Carregar Jogo 
 |Carregar Jogo| |
 |--------------|-----------------------------|
-| Atores            | usuário |
-| Sumário           | carrega o jogo no sistema |
-| Pré-Condições     | ter um arquivo txt com as notações do jogo |
+| Atores            | Usuário |
+| Sumário           | Carrega o jogo no sistema |
+| Pré-Condições     | Ter um arquivo txt com as notações do jogo |
+| Pós-Condições     | O jogo é salvo no aparelho|
+| Ponto de Inclusão | Não há                   |
+| Ponto de Extensão | Não há                   |
 
 
 ## Fluxo Principal 
