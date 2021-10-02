@@ -1,6 +1,6 @@
 ## Carregar Jogo 
-|           Carrega jogo        |
-|-------------------------------------------|
+|Carregar Jogo| |
+|--------------|-----------------------------|
 | Atores            | usuário |
 | Sumário           | carrega o jogo no sistema |
 | Pré-Condições     | ter um arquivo txt com as notações do jogo |
