@@ -15,7 +15,7 @@
 
 | Ações do Ator     | Ações do Sistema         |
 |:------------------|:-------------------------|
-| 1. clica em carregar jogo| 2.le o arquivo do jogo<br> 3. faz um analise do momento atual|
+| 1. clica em carregar jogo| 2.le o arquivo do jogo<br> 3. faz um analise do momento atual <br> 4. o sistema devolve o melhor movimento a ser feito e a porcentagens de erros até o momento|
 
 ## Fluxo de Exceção a - Problema ao ler o arquivo (Ramificação do 2)
 
